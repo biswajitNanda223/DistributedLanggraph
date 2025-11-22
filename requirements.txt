@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+celery
+redis
+requests
+langchain
+langchain-core
+langchain-community
+langgraph
+langchain-google-genai
+python-dotenv
+gunicorn
+flower
